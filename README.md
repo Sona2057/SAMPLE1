@@ -1,21 +1,20 @@
 # Entity Relationship Diagram (ERD)
 
-**File:** `ERD_FINAL.pdf`
+**File:** `ERD_FINAL_1.pdf`
 **Database:** Hospital Database (MySQL 8.0, exported as `hospital_database.sql`)
-**Module:** HPDM172 Computational Skills for Health and Life Sciences
 
-## 1. Purpose
-The ERD is the planning and design document for the hospital database. It shows the ten tables, the fields and data types in each, the primary and foreign keys, and how the tables relate. It is used to check the database against the requirements in the assignment brief.
+## Purpose
+The ERD is the planning and design document for the hospital database. It illustrates the database tables, their attributes, primary keys, foreign keys and the relationships between different entities. The diagram helps explain how information relating to hospitals, doctors, patients, appointments, diseases, medications, prescriptions and laboratory results is organised and connected.
 
-## 2. How the ERD was created
+## How the ERD was created
 1. The database was imported into MySQL Workbench 8.0.
 2. The schema containing the hospital tables was selected.
 3. **Database → Reverse Engineer** was used to generate the ERD from the existing database, so the diagram matches the implemented tables, keys and relationships.
 4. The tables, columns and keys were reviewed, and the relationship lines were checked against the brief.
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
-6. The diagram was exported as `ERD_FINAL.pdf` and saved in the repository.
+6. The diagram was exported as `ERD_FINAL_1.pdf` and saved in the repository.
 
-## 3. Tables
+## Tables
 
 | Table | Purpose | Keys |
 |---|---|---|
