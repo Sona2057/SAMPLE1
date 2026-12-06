@@ -29,7 +29,7 @@ The ERD is the planning and design document for the hospital database. It illust
 | `appointments` | Scheduled appointments for a patient with a doctor | PK `appointment_id`; FKs `patient_id`, `doctor_id` |
 | `lab_results` | Test type, result and date for a patient, requested by a doctor | PK `lab_result_id`; FKs `patient_id`, `doctor_id` |
 
-## 4. Relationships
+## Relationships
 Every relationship is enforced in MySQL as a foreign key constraint.
 
 **One-to-many**
@@ -54,13 +54,13 @@ Each doctor works at one hospital, and each patient is registered with one docto
 
 A many-to-many relationship cannot be stored directly in one table. Each junction table splits it into two one-to-many relationships, using its two foreign keys together as a composite primary key.
 
-## 5. Data types and naming
+## Data types and naming
 - Table names are lowercase snake_case (for example `lab_results`).
 - Primary keys are named `<table>_id`, and foreign keys use the same name as the key they reference.
 - IDs are `VARCHAR(10)`, names and addresses are `VARCHAR`, dates are `DATE`, appointment times are `DATETIME`, bed count is `INT`, and the emergency service flag is `TINYINT(1)` (1 = available, 0 = unavailable).
 - `hospital_name` is `UNIQUE`, and all columns are `NOT NULL` except `accreditation_date`.
 
-## 6. Reading the diagram
+## Reading the diagram
 
 | Symbol | Meaning |
 |---|---|
@@ -71,5 +71,5 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 | Dashed line | Non-identifying relationship: the foreign key is not part of the child's primary key |
 | Crow's foot | The "many" side of a relationship |
 
-## 7. Relationships in the database
-The ERD shows that the relationships required by the brief are set up in MySQL. All 9 one-to-many relationships are implemented as foreign key constraints, and the two many-to-many relationships use the junction tables `doctor_disease` and `disease_medication`. Because the diagram was generated from the database, it confirms that the implemented relationships match the design.
+## Relationships in the database
+The ERD shows that the relationships are set up in MySQL. All 9 one-to-many relationships are implemented as foreign key constraints, and the two many-to-many relationships use the junction tables `doctor_disease` and `disease_medication`. Because the diagram was generated from the database.
